@@ -261,8 +261,8 @@
           </div>
         </a>
 
-        <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-stone-700">
-          <a href="#collections" class="hover:text-oak transition-colors whitespace-nowrap">Прайс Roots</a>
+        <nav class="hidden lg:flex items-center gap-3.5 xl:gap-5 text-[13px] xl:text-sm font-medium text-stone-700">
+          <a href="#collections" class="hover:text-oak transition-colors whitespace-nowrap">Прайс</a>
           <a href="#factory" class="hover:text-oak transition-colors whitespace-nowrap">Завод</a>
           <a href="#compare" class="hover:text-oak transition-colors whitespace-nowrap">Сравнение</a>
           <a href="#stock" class="hover:text-oak transition-colors whitespace-nowrap">Наличие</a>
@@ -274,8 +274,8 @@
           <a href="#faq" class="hover:text-oak transition-colors whitespace-nowrap">FAQ</a>
         </nav>
 
-        <div class="hidden sm:flex items-center gap-3 shrink-0">
-          <a href="tel:+79219669452" class="text-sm font-semibold text-stone-800 hover:text-oak transition-colors whitespace-nowrap">
+        <div class="hidden sm:flex items-center gap-2.5 shrink-0">
+          <a href="tel:+79219669452" class="text-[13px] xl:text-sm font-semibold text-stone-800 hover:text-oak transition-colors whitespace-nowrap">
             +7 (921) 966-94-52
           </a>
           <a href="https://t.me/aparket" target="_blank" rel="noopener noreferrer"
@@ -1548,7 +1548,7 @@
             <td class="py-3 px-4 font-bold text-ink whitespace-nowrap">${item.sku}${codeHtml}</td>
             <td class="py-3 px-3 text-xs text-stone-600 whitespace-nowrap">${item.collection} · ${String(item.thickness_mm).replace('.', ',')} мм</td>
             <td class="py-3 px-3 font-medium text-ink">${item.name}</td>
-            <td class="py-3 px-3 text-[11px] text-stone-600 whitespace-nowrap">${item.size_cm ? `${item.size_cm} см<span class="block text-[10px] text-stone-400">${item.pcs_per_pack} шт / ${String(item.m2_per_pack.toFixed(2)).replace('.', ',')} м²</span>` : '—'}</td>
+            <td class="py-3 px-3 text-[11px] text-stone-600 whitespace-nowrap">${item.size_cm ? `${item.size_cm} см<span class="block text-[10px] text-stone-400">${item.pcs_per_pack || '—'} шт / ${typeof item.m2_per_pack === 'number' ? String(item.m2_per_pack.toFixed(2)).replace('.', ',') : '—'} м²</span>` : '—'}</td>
             <td class="py-3 px-3 text-right font-bold text-ink whitespace-nowrap">${item.price_m2.toLocaleString('ru-RU')} ₽</td>
             <td class="py-3 px-3 text-center whitespace-nowrap ${spbCls}">${item.spb_packs} уп${item.spb_packs > 0 && item.m2_per_pack ? `<span class="block text-[10px] font-normal text-stone-500">≈ ${(item.spb_packs * item.m2_per_pack).toFixed(1).replace('.', ',')} м²</span>` : ''}</td>
             <td class="py-3 px-3 text-center whitespace-nowrap ${mskCls}">${item.msk_packs} уп${item.msk_packs > 0 && item.m2_per_pack ? `<span class="block text-[10px] font-normal text-stone-500">≈ ${(item.msk_packs * item.m2_per_pack).toFixed(1).replace('.', ',')} м²</span>` : ''}</td>
@@ -1816,8 +1816,6 @@ if (window.lucide) lucide.createIcons();
           });
           btn.className = 'filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-colors bg-ink text-white';
           renderCollections();
-      initStockControls();
-      renderStockTable();
         });
       });
 
@@ -1880,6 +1878,8 @@ if (window.lucide) lucide.createIcons();
       renderFaq();
       updateCalculator();
       initEvents();
+      initStockControls();
+      renderStockTable();
       if (window.lucide) lucide.createIcons();
     });
   </script>
