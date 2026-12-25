@@ -252,7 +252,8 @@
     /* Bulletproof mobile visibility & overflow guards */
     #stockDesktopTableWrap { display: none; }
     #stockMobileCards { display: block; }
-    #stockSearchInput { width: 100%; max-width: 100%; box-sizing: border-box; }
+    html, body { max-width: 100%; overflow-x: hidden; }
+    #stockSearchInput { display: block; width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; }
     #calcCollection, #calcPattern { width: 100%; max-width: 100%; box-sizing: border-box; }
     @media (min-width: 768px) {
       #stockDesktopTableWrap { display: block; }
@@ -617,8 +618,8 @@
           </div>
         </div>
 
-        <div class="bg-sand border border-stone-200 rounded-3xl p-4 sm:p-5 mb-6 space-y-4">
-          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 min-w-0">
+        <div class="bg-sand border border-stone-200 rounded-3xl p-4 sm:p-5 mb-6 space-y-4 overflow-hidden w-full max-w-full">
+          <div class="flex flex-col lg:flex-row lg:flex-wrap lg:items-center justify-between gap-3 w-full max-w-full min-w-0">
             <div id="stockColFilters" class="flex flex-wrap gap-2">
               <button type="button" data-stock-col="all" class="stock-col-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-ink text-white transition-colors">Все (50)</button>
               <button type="button" data-stock-col="Roots 40" class="stock-col-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-stone-700 border border-stone-200 hover:border-oak transition-colors">Roots 40</button>
@@ -628,7 +629,7 @@
             </div>
 
             <div class="relative w-full lg:w-72 min-w-0">
-              <input id="stockSearchInput" type="text" placeholder="Поиск по артикулу или декору..."
+              <input id="stockSearchInput" type="search" autocomplete="off" placeholder="Поиск по артикулу или декору..."
                      class="w-full px-3.5 py-2 rounded-xl bg-white border border-stone-300 text-xs sm:text-sm focus:outline-none focus:border-oak" />
             </div>
           </div>
@@ -1666,7 +1667,32 @@
       const tbody = document.getElementById('stockTableBody');
       const mobileWrap = document.getElementById('stockMobileCards');
       if (!tbody && !mobileWrap) return;
-      const q = stockSearch.trim().toLowerCase();
+      const q = String(stockSearch || '').trim().toLowerCase().replace(/ё/g, 'е');
+      const SYN_MAP = {
+        'herringbone': 'елка елочка английская елка',
+        'country': 'кантри',
+        'classic': 'классик',
+        'cantera': 'кантера',
+        'triana': 'триана',
+        'meteora': 'метеора',
+        'lugano': 'лугано',
+        'mattina': 'маттина',
+        'fiastra': 'фиастра',
+        'mustang': 'мустанг',
+        'galtymore': 'галтимор',
+        'galway': 'голуэй',
+        'sierra': 'сьерра',
+        'glyde': 'глайд',
+        'laurel': 'лавровый',
+        'midland': 'мидленд',
+        'blackjack': 'блэкджек',
+        'nashville': 'нэшвилл',
+        'walnut': 'орех',
+        'oak': 'дуб',
+        'ash': 'ясень',
+        'slate': 'сланец',
+        'mexican': 'мексиканский'
+      };
       const filtered = STOCK_ITEMS.filter(item => {
         const colVal = String(item.collection || '').trim();
         const spbCnt = Number(item.spb_packs) || 0;
@@ -1675,7 +1701,10 @@
         if (stockAvailFilter === 'spb' && spbCnt <= 0) return false;
         if (stockAvailFilter === 'any' && (spbCnt <= 0 && mskCnt <= 0)) return false;
         if (q) {
-          const hay = `${item.sku} ${item.code || ''} ${item.collection} ${item.name}`.toLowerCase();
+          let hay = `${item.sku || ''} ${item.code || ''} ${item.collection || ''} ${item.name || ''} ${item.decor || ''} ${item.size_cm || ''} ${item.size || ''} ${item.thickness_mm || ''}`.toLowerCase().replace(/ё/g, 'е');
+          for (const [en, ru] of Object.entries(SYN_MAP)) {
+            if (hay.includes(en)) hay += ' ' + ru;
+          }
           if (!hay.includes(q)) return false;
         }
         return true;
@@ -1763,7 +1792,10 @@
       document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
     })();
 
+    let stockControlsInited = false;
     function initStockControls() {
+      if (stockControlsInited) return;
+      stockControlsInited = true;
       document.querySelectorAll('.stock-col-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           stockColFilter = btn.getAttribute('data-stock-col');
@@ -1788,10 +1820,11 @@
 
       const sInput = document.getElementById('stockSearchInput');
       if (sInput) {
-        sInput.addEventListener('input', () => {
-          stockSearch = sInput.value;
+        const onStockSearch = () => {
+          stockSearch = sInput.value || '';
           renderStockTable();
-        });
+        };
+        ['input', 'keyup', 'change', 'search'].forEach(ev => sInput.addEventListener(ev, onStockSearch));
       }
 
       // Attempt live load from ./stock.json when hosted on server, keep inline fallback offline
@@ -2003,8 +2036,6 @@ if (window.lucide) lucide.createIcons();
           });
           btn.className = 'filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-colors bg-ink text-white';
           renderCollections();
-      initStockControls();
-      renderStockTable();
         });
       });
 
@@ -2060,15 +2091,22 @@ if (window.lucide) lucide.createIcons();
       });
     }
 
-    document.addEventListener('DOMContentLoaded', () => {
+    function bootModuleoPage() {
       populateCalcSelect();
       renderCollections();
       renderDecors();
       renderFaq();
       updateCalculator();
       initEvents();
+      initStockControls();
+      renderStockTable();
       if (window.lucide) lucide.createIcons();
-    });
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', bootModuleoPage);
+    } else {
+      bootModuleoPage();
+    }
   </script>
 
   <!-- Lightbox Modal for Showroom Photo Preview -->
