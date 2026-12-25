@@ -19,7 +19,13 @@
       "price_m2": 2720,
       "spb_packs": 72,
       "msk_packs": 4,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 32,
+      "wear_layer_mm": 0.4,
+      "size_cm": "132 × 19,6",
+      "pcs_per_pack": 15,
+      "m2_per_pack": 3.88,
+      "image": "images/R40-24837.webp"
     },
     {
       "sku": "R40-24958",
@@ -30,7 +36,13 @@
       "price_m2": 2720,
       "spb_packs": 33,
       "msk_packs": 71,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 32,
+      "wear_layer_mm": 0.4,
+      "size_cm": "132 × 19,6",
+      "pcs_per_pack": 15,
+      "m2_per_pack": 3.88,
+      "image": "images/R40-24958.webp"
     },
     {
       "sku": "R40-46990",
@@ -41,7 +53,13 @@
       "price_m2": 2720,
       "spb_packs": 0,
       "msk_packs": 81,
-      "status": "on_order_msk"
+      "status": "on_order_msk",
+      "wear_class": 32,
+      "wear_layer_mm": 0.4,
+      "size_cm": "65,9 × 32,9",
+      "pcs_per_pack": 18,
+      "m2_per_pack": 3.9,
+      "image": "images/R40-46990.webp"
     },
     {
       "sku": "R40-46921",
@@ -52,7 +70,13 @@
       "price_m2": 2720,
       "spb_packs": 115,
       "msk_packs": 1,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 32,
+      "wear_layer_mm": 0.4,
+      "size_cm": "65,9 × 32,9",
+      "pcs_per_pack": 18,
+      "m2_per_pack": 3.9,
+      "image": "images/R40-46921.webp"
     },
     {
       "sku": "R40-22110",
@@ -63,7 +87,13 @@
       "price_m2": 2720,
       "spb_packs": 180,
       "msk_packs": 116,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 32,
+      "wear_layer_mm": 0.4,
+      "size_cm": "132 × 19,6",
+      "pcs_per_pack": 15,
+      "m2_per_pack": 3.88,
+      "image": "images/R40-22110.webp"
     },
     {
       "sku": "R40-22821",
@@ -74,7 +104,13 @@
       "price_m2": 2720,
       "spb_packs": 0,
       "msk_packs": 5,
-      "status": "on_order_msk"
+      "status": "on_order_msk",
+      "wear_class": 32,
+      "wear_layer_mm": 0.4,
+      "size_cm": "132 × 19,6",
+      "pcs_per_pack": 15,
+      "m2_per_pack": 3.88,
+      "image": "images/R40-22821.webp"
     },
     {
       "sku": "R55-22229",
@@ -85,7 +121,13 @@
       "price_m2": 2885,
       "spb_packs": 19,
       "msk_packs": 40,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "132 × 19,6",
+      "pcs_per_pack": 14,
+      "m2_per_pack": 3.62,
+      "image": "images/R55-22229.webp"
     },
     {
       "sku": "R55-46943",
@@ -96,7 +138,13 @@
       "price_m2": 2885,
       "spb_packs": 18,
       "msk_packs": 27,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "65,9 × 32,9",
+      "pcs_per_pack": 16,
+      "m2_per_pack": 3.47,
+      "image": "images/R55-46943.webp"
     },
     {
       "sku": "R55-46967",
@@ -107,7 +155,13 @@
       "price_m2": 2885,
       "spb_packs": 0,
       "msk_packs": 0,
-      "status": "out_of_stock"
+      "status": "out_of_stock",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "65,9 × 32,9",
+      "pcs_per_pack": 16,
+      "m2_per_pack": 3.47,
+      "image": "images/R55-46967.webp"
     },
     {
       "sku": "R55-46990",
@@ -118,7 +172,12 @@
       "price_m2": 2885,
       "spb_packs": 0,
       "msk_packs": 37,
-      "status": "on_order_msk"
+      "status": "on_order_msk",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "98,6 × 49,3",
+      "pcs_per_pack": 10,
+      "m2_per_pack": 4.86
     },
     {
       "sku": "R55-46233",
@@ -129,7 +188,13 @@
       "price_m2": 2885,
       "spb_packs": 11,
       "msk_packs": 1,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "98,6 × 49,3",
+      "pcs_per_pack": 10,
+      "m2_per_pack": 4.86,
+      "image": "images/R55-46233.webp"
     },
     {
       "sku": "R55-46922",
@@ -140,7 +205,13 @@
       "price_m2": 2885,
       "spb_packs": 7,
       "msk_packs": 0,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "98,6 × 49,3",
+      "pcs_per_pack": 10,
+      "m2_per_pack": 4.86,
+      "image": "images/R55-46922.webp"
     },
     {
       "sku": "RE-54991",
@@ -151,7 +222,13 @@
       "price_m2": 3056,
       "spb_packs": 0,
       "msk_packs": 165,
-      "status": "on_order_msk"
+      "status": "on_order_msk",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "132 × 19,6",
+      "pcs_per_pack": 14,
+      "m2_per_pack": 3.62,
+      "image": "images/RE-54991.webp"
     },
     {
       "sku": "RE-54925",
@@ -162,7 +239,13 @@
       "price_m2": 3056,
       "spb_packs": 0,
       "msk_packs": 4,
-      "status": "on_order_msk"
+      "status": "on_order_msk",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "132 × 19,6",
+      "pcs_per_pack": 14,
+      "m2_per_pack": 3.62,
+      "image": "images/RE-54925.webp"
     },
     {
       "sku": "RE-86237",
@@ -173,7 +256,13 @@
       "price_m2": 3056,
       "spb_packs": 24,
       "msk_packs": 33,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "149,8 × 21,4",
+      "pcs_per_pack": 10,
+      "m2_per_pack": 3.21,
+      "image": "images/RE-86237.webp"
     },
     {
       "sku": "RE-87938",
@@ -184,7 +273,13 @@
       "price_m2": 3056,
       "spb_packs": 0,
       "msk_packs": 172,
-      "status": "on_order_msk"
+      "status": "on_order_msk",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "132 × 19,6",
+      "pcs_per_pack": 14,
+      "m2_per_pack": 3.62,
+      "image": "images/RE-87938.webp"
     },
     {
       "sku": "RE-51222",
@@ -195,7 +290,13 @@
       "price_m2": 3056,
       "spb_packs": 1,
       "msk_packs": 0,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "149,8 × 21,4",
+      "pcs_per_pack": 10,
+      "m2_per_pack": 3.21,
+      "image": "images/RE-51222.webp"
     },
     {
       "sku": "RE-70939",
@@ -206,7 +307,13 @@
       "price_m2": 3056,
       "spb_packs": 0,
       "msk_packs": 0,
-      "status": "out_of_stock"
+      "status": "out_of_stock",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "98,6 × 49,3",
+      "pcs_per_pack": 10,
+      "m2_per_pack": 4.86,
+      "image": "images/RE-70939.webp"
     },
     {
       "sku": "RE-88299",
@@ -217,7 +324,13 @@
       "price_m2": 3056,
       "spb_packs": 1,
       "msk_packs": 0,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "149,8 × 21,4",
+      "pcs_per_pack": 10,
+      "m2_per_pack": 3.21,
+      "image": "images/RE-88299.webp"
     },
     {
       "sku": "RE-58346",
@@ -228,7 +341,13 @@
       "price_m2": 3056,
       "spb_packs": 39,
       "msk_packs": 16,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "132 × 19,6",
+      "pcs_per_pack": 14,
+      "m2_per_pack": 3.62,
+      "image": "images/RE-58346.webp"
     },
     {
       "sku": "RH-22229",
@@ -239,7 +358,13 @@
       "price_m2": 3191,
       "spb_packs": 0,
       "msk_packs": 0,
-      "status": "out_of_stock"
+      "status": "out_of_stock",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "63,2 × 15,8",
+      "pcs_per_pack": 24,
+      "m2_per_pack": 2.4,
+      "image": "images/RH-22229.webp"
     },
     {
       "sku": "RH-54991",
@@ -250,7 +375,13 @@
       "price_m2": 3191,
       "spb_packs": 0,
       "msk_packs": 162,
-      "status": "on_order_msk"
+      "status": "on_order_msk",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "63,2 × 15,8",
+      "pcs_per_pack": 24,
+      "m2_per_pack": 2.4,
+      "image": "images/RH-54991.webp"
     },
     {
       "sku": "RH-86237",
@@ -261,7 +392,13 @@
       "price_m2": 3191,
       "spb_packs": 1,
       "msk_packs": 0,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "63,2 × 15,8",
+      "pcs_per_pack": 24,
+      "m2_per_pack": 2.4,
+      "image": "images/RH-86237.webp"
     },
     {
       "sku": "R40-24130",
@@ -272,7 +409,13 @@
       "price_m2": 2720,
       "spb_packs": 60,
       "msk_packs": 0,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 32,
+      "wear_layer_mm": 0.4,
+      "size_cm": "132 × 19,6",
+      "pcs_per_pack": 15,
+      "m2_per_pack": 3.88,
+      "image": "images/R40-24130.webp"
     },
     {
       "sku": "R40-22231",
@@ -283,7 +426,13 @@
       "price_m2": 2720,
       "spb_packs": 0,
       "msk_packs": 21,
-      "status": "on_order_msk"
+      "status": "on_order_msk",
+      "wear_class": 32,
+      "wear_layer_mm": 0.4,
+      "size_cm": "132 × 19,6",
+      "pcs_per_pack": 15,
+      "m2_per_pack": 3.88,
+      "image": "images/R40-22231.webp"
     },
     {
       "sku": "R55-20896",
@@ -294,7 +443,13 @@
       "price_m2": 2885,
       "spb_packs": 36,
       "msk_packs": 0,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "149,8 × 21,4",
+      "pcs_per_pack": 10,
+      "m2_per_pack": 3.21,
+      "image": "images/R55-20896.webp"
     },
     {
       "sku": "R55-22220",
@@ -305,7 +460,13 @@
       "price_m2": 2885,
       "spb_packs": 43,
       "msk_packs": 9,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "132 × 19,6",
+      "pcs_per_pack": 14,
+      "m2_per_pack": 3.62,
+      "image": "images/R55-22220.webp"
     },
     {
       "sku": "R55-46894",
@@ -316,7 +477,13 @@
       "price_m2": 2885,
       "spb_packs": 0,
       "msk_packs": 69,
-      "status": "on_order_msk"
+      "status": "on_order_msk",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "98,6 × 49,3",
+      "pcs_per_pack": 10,
+      "m2_per_pack": 4.86,
+      "image": "images/R55-46894.webp"
     },
     {
       "sku": "R55-46820",
@@ -327,7 +494,13 @@
       "price_m2": 2885,
       "spb_packs": 0,
       "msk_packs": 64,
-      "status": "on_order_msk"
+      "status": "on_order_msk",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "49,3 × 49,3",
+      "pcs_per_pack": 14,
+      "m2_per_pack": 3.4,
+      "image": "images/R55-46820.webp"
     },
     {
       "sku": "R55-22126",
@@ -338,7 +511,13 @@
       "price_m2": 2885,
       "spb_packs": 61,
       "msk_packs": 24,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "149,8 × 21,4",
+      "pcs_per_pack": 10,
+      "m2_per_pack": 3.21,
+      "image": "images/R55-22126.webp"
     },
     {
       "sku": "R55-46630",
@@ -349,7 +528,13 @@
       "price_m2": 2885,
       "spb_packs": 36,
       "msk_packs": 15,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "98,6 × 49,3",
+      "pcs_per_pack": 10,
+      "m2_per_pack": 4.86,
+      "image": "images/R55-46630.webp"
     },
     {
       "sku": "R55-46643",
@@ -360,7 +545,13 @@
       "price_m2": 2885,
       "spb_packs": 0,
       "msk_packs": 213,
-      "status": "on_order_msk"
+      "status": "on_order_msk",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "98,6 × 49,3",
+      "pcs_per_pack": 10,
+      "m2_per_pack": 4.86,
+      "image": "images/R55-46643.webp"
     },
     {
       "sku": "RE-70177",
@@ -371,7 +562,13 @@
       "price_m2": 3056,
       "spb_packs": 65,
       "msk_packs": 66,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "98,6 × 49,3",
+      "pcs_per_pack": 10,
+      "m2_per_pack": 4.86,
+      "image": "images/RE-70177.webp"
     },
     {
       "sku": "RE-54932",
@@ -382,7 +579,13 @@
       "price_m2": 3056,
       "spb_packs": 54,
       "msk_packs": 55,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "132 × 19,6",
+      "pcs_per_pack": 14,
+      "m2_per_pack": 3.62,
+      "image": "images/RE-54932.webp"
     },
     {
       "sku": "RE-87863",
@@ -393,7 +596,13 @@
       "price_m2": 3056,
       "spb_packs": 0,
       "msk_packs": 2,
-      "status": "on_order_msk"
+      "status": "on_order_msk",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "132 × 19,6",
+      "pcs_per_pack": 14,
+      "m2_per_pack": 3.62,
+      "image": "images/RE-87863.webp"
     },
     {
       "sku": "RE-58936",
@@ -404,7 +613,13 @@
       "price_m2": 3056,
       "spb_packs": 0,
       "msk_packs": 64,
-      "status": "on_order_msk"
+      "status": "on_order_msk",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "132 × 19,6",
+      "pcs_per_pack": 14,
+      "m2_per_pack": 3.62,
+      "image": "images/RE-58936.webp"
     },
     {
       "sku": "RE-86936",
@@ -415,7 +630,13 @@
       "price_m2": 3056,
       "spb_packs": 0,
       "msk_packs": 45,
-      "status": "on_order_msk"
+      "status": "on_order_msk",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "149,8 × 21,4",
+      "pcs_per_pack": 10,
+      "m2_per_pack": 3.21,
+      "image": "images/RE-86936.webp"
     },
     {
       "sku": "RE-54852",
@@ -426,7 +647,13 @@
       "price_m2": 3056,
       "spb_packs": 0,
       "msk_packs": 2,
-      "status": "on_order_msk"
+      "status": "on_order_msk",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "132 × 19,6",
+      "pcs_per_pack": 14,
+      "m2_per_pack": 3.62,
+      "image": "images/RE-54852.webp"
     },
     {
       "sku": "RH-86936",
@@ -437,7 +664,13 @@
       "price_m2": 3191,
       "spb_packs": 0,
       "msk_packs": 447,
-      "status": "on_order_msk"
+      "status": "on_order_msk",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "63,2 × 15,8",
+      "pcs_per_pack": 24,
+      "m2_per_pack": 2.4,
+      "image": "images/RH-86936.webp"
     },
     {
       "sku": "RH-58876",
@@ -448,7 +681,13 @@
       "price_m2": 3191,
       "spb_packs": 31,
       "msk_packs": 0,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "63,2 × 15,8",
+      "pcs_per_pack": 24,
+      "m2_per_pack": 2.4,
+      "image": "images/RH-58876.webp"
     },
     {
       "sku": "R55-46910",
@@ -459,7 +698,13 @@
       "price_m2": 2885,
       "spb_packs": 29,
       "msk_packs": 25,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "49,3 × 49,3",
+      "pcs_per_pack": 14,
+      "m2_per_pack": 3.4,
+      "image": "images/R55-46910.webp"
     },
     {
       "sku": "R55-46930",
@@ -470,7 +715,13 @@
       "price_m2": 2885,
       "spb_packs": 26,
       "msk_packs": 0,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "98,6 × 49,3",
+      "pcs_per_pack": 10,
+      "m2_per_pack": 4.86,
+      "image": "images/R55-46930.webp"
     },
     {
       "sku": "RE-86972",
@@ -481,7 +732,13 @@
       "price_m2": 3056,
       "spb_packs": 62,
       "msk_packs": 14,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "149,8 × 21,4",
+      "pcs_per_pack": 10,
+      "m2_per_pack": 3.21,
+      "image": "images/RE-86972.webp"
     },
     {
       "sku": "RE-51822",
@@ -492,7 +749,13 @@
       "price_m2": 3056,
       "spb_packs": 65,
       "msk_packs": 0,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "149,8 × 21,4",
+      "pcs_per_pack": 10,
+      "m2_per_pack": 3.21,
+      "image": "images/RE-51822.webp"
     },
     {
       "sku": "RE-58876",
@@ -503,7 +766,13 @@
       "price_m2": 3056,
       "spb_packs": 3,
       "msk_packs": 11,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "132 × 19,6",
+      "pcs_per_pack": 14,
+      "m2_per_pack": 3.62,
+      "image": "images/RE-58876.webp"
     },
     {
       "sku": "RH-86218",
@@ -514,7 +783,12 @@
       "price_m2": 3191,
       "spb_packs": 75,
       "msk_packs": 0,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "63,2 × 15,8",
+      "pcs_per_pack": 24,
+      "m2_per_pack": 2.4
     },
     {
       "sku": "RH-86851",
@@ -525,7 +799,12 @@
       "price_m2": 3191,
       "spb_packs": 59,
       "msk_packs": 0,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "63,2 × 15,8",
+      "pcs_per_pack": 24,
+      "m2_per_pack": 2.4
     },
     {
       "sku": "RH-22877",
@@ -536,7 +815,12 @@
       "price_m2": 3191,
       "spb_packs": 0,
       "msk_packs": 0,
-      "status": "out_of_stock"
+      "status": "out_of_stock",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "63,2 × 15,8",
+      "pcs_per_pack": 24,
+      "m2_per_pack": 2.4
     },
     {
       "sku": "RH-51229",
@@ -547,7 +831,12 @@
       "price_m2": 3191,
       "spb_packs": 52,
       "msk_packs": 0,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "63,2 × 15,8",
+      "pcs_per_pack": 24,
+      "m2_per_pack": 2.4
     },
     {
       "sku": "RH-20216",
@@ -558,7 +847,26 @@
       "price_m2": 3191,
       "spb_packs": 75,
       "msk_packs": 0,
-      "status": "in_stock_spb"
+      "status": "in_stock_spb",
+      "wear_class": 33,
+      "wear_layer_mm": 0.55,
+      "size_cm": "63,2 × 15,8",
+      "pcs_per_pack": 24,
+      "m2_per_pack": 2.4
     }
-  ]
+  ],
+  "fire_certificate": {
+    "number": "№ RU С-BE.ПБ68.В.01446/23",
+    "regulation": "Федеральный закон № 123-ФЗ (обязательная сертификация)",
+    "valid_from": "2023-06-15",
+    "valid_to": "2028-06-14",
+    "applicant": "ООО «АЙВИСИ-ВОСТОК» (Лен. обл., д. Новосаратовка, промзона «Уткина Заводь»)",
+    "manufacturer": "IVC BV, Бельгия (Nijverheidslaan 29, B-8580, Avelgem)",
+    "certifier": "ООО «Пожарная Сертификационная Компания» (POCC RU.0001.11ПБ68)",
+    "products": "Moduleo Roots 0,40, Roots 0,55, Roots 0,55 Herringbone, Roots 0,55 EIR, Roots 0,55 EIR Herringbone (серийный выпуск)",
+    "test_protocol": "№ ППБ-691/06-2023 от 14.06.2023",
+    "okpd2": "22.23.15",
+    "tnved_eaeu": "3918",
+    "note": "Класс КМ указан в Приложении №1 к сертификату (не прилагалось к скану)."
+  }
 }
