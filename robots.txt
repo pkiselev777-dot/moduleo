@@ -1,28 +1,27 @@
-User-agent: *
-Allow: /
-
 User-agent: Googlebot
 Allow: /
 
-User-agent: YandexBot
-Allow: /
-Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&gclid
-
-User-agent: GPTBot
+User-agent: Yandex
 Allow: /
 
 User-agent: OAI-SearchBot
 Allow: /
 
-User-agent: ClaudeBot
-Allow: /
-
 User-agent: PerplexityBot
 Allow: /
 
-User-agent: Google-Extended
+User-agent: GPTBot
 Allow: /
+
+User-agent: *
+Allow: /
+Allow: /favicon.ico
+Allow: /favicon.svg
+Allow: /apple-touch-icon.png
+Allow: /feed.yml
+Allow: /stock.json
+Allow: /llms.txt
+Allow: /images/
 
 Host: https://moduleo.spb.ru
 Sitemap: https://moduleo.spb.ru/sitemap.xml
-# LLMs map: https://moduleo.spb.ru/llms.txt
