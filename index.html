@@ -2569,10 +2569,30 @@
     }
 
     (function initLightboxListeners() {
-      const lb = document.getElementById('photoLightbox');
-      const closeBtn = document.getElementById('photoLightboxClose');
-      if (closeBtn) closeBtn.addEventListener('click', closeLightbox);
-      if (lb) lb.addEventListener('click', (e) => { if (e.target === lb) closeLightbox(); });
+      function bindLb() {
+        const lb = document.getElementById('photoLightbox');
+        const closeBtn = document.getElementById('photoLightboxClose');
+        if (closeBtn && !closeBtn.dataset.lbBound) {
+          closeBtn.dataset.lbBound = '1';
+          closeBtn.addEventListener('click', (e) => { e.stopPropagation(); closeLightbox(); });
+        }
+        if (lb && !lb.dataset.lbBound) {
+          lb.dataset.lbBound = '1';
+          lb.addEventListener('click', (e) => { if (e.target === lb) closeLightbox(); });
+        }
+      }
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', bindLb);
+      } else {
+        bindLb();
+      }
+      document.addEventListener('click', (e) => {
+        if (e.target && (e.target.id === 'photoLightboxClose' || (e.target.closest && e.target.closest('#photoLightboxClose')))) {
+          closeLightbox();
+        } else if (e.target && e.target.id === 'photoLightbox') {
+          closeLightbox();
+        }
+      });
       document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
     })();
 
@@ -2892,11 +2912,11 @@
   </script>
 
   <!-- Lightbox Modal for Showroom Photo Preview -->
-  <div id="photoLightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4" role="dialog" aria-modal="true" aria-label="Просмотр фото декора">
+  <div id="photoLightbox" onclick="if(event.target===this)closeLightbox()" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4" role="dialog" aria-modal="true" aria-label="Просмотр фото декора">
     <div class="relative max-w-3xl w-full bg-white rounded-2xl overflow-hidden shadow-2xl">
       <div class="flex items-center justify-between gap-2 px-4 py-3 border-b border-stone-200">
         <span id="photoLightboxTitle" class="text-sm font-bold text-ink truncate">Декор Moduleo Roots</span>
-        <button id="photoLightboxClose" type="button" aria-label="Закрыть" class="w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 text-ink font-bold text-lg leading-none flex items-center justify-center shrink-0">&times;</button>
+        <button id="photoLightboxClose" type="button" onclick="closeLightbox()" aria-label="Закрыть" style="position:relative;z-index:20;cursor:pointer;" class="w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 text-ink font-bold text-lg leading-none flex items-center justify-center shrink-0">&times;</button>
       </div>
       <div id="photoLightboxToggle" class="hidden flex items-center gap-2 px-4 py-2 bg-sand border-b border-stone-200">
         <button id="lbBtnSample" type="button" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-ink text-white">Образец вблизи</button>
