@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 12:00">
+<yml_catalog date="2026-12-28 12:35">
   <shop>
     <name>А-паркет — Moduleo Roots СПб</name>
     <company>Специализированный шоурум Moduleo Roots в СПб — А-паркет</company>
@@ -23,9 +23,9 @@
         <vendor>Moduleo</vendor>
         <vendorCode>R40-24837</vendorCode>
         <name>Moduleo Roots 40 Classic Oak 24837Q</name>
-        <description>Клеевой кварцвинил Moduleo Roots 40 Classic Oak 24837Q, толщина 2,35 мм, защитный слой 0,4 мм (класс 32). Формат планки 132 × 19,6 см, в упаковке 15 шт / 3,88 м² (≈ 10 554 ₽/уп). Шоурум А-паркет: Санкт-Петербург, ул. Маршала Говорова, 25.</description>
+        <description>Клеевой кварцвинил Moduleo Roots 40 Classic Oak 24837Q, толщина 2,4 мм, защитный слой 0,4 мм (класс 32). Формат планки 132 × 19,6 см, в упаковке 15 шт / 3,88 м² (≈ 10 554 ₽/уп). Шоурум А-паркет: Санкт-Петербург, ул. Маршала Говорова, 25.</description>
         <country_of_origin>Бельгия</country_of_origin>
-        <param name="Толщина" unit="мм">2,35</param>
+        <param name="Толщина" unit="мм">2,4</param>
         <param name="Защитный слой" unit="мм">0,4</param>
         <param name="Класс">32</param>
         <param name="Размер планки" unit="см">132 × 19,6</param>
@@ -40,9 +40,9 @@
         <vendor>Moduleo</vendor>
         <vendorCode>R40-24958</vendorCode>
         <name>Moduleo Roots 40 Country Oak 24958Q</name>
-        <description>Клеевой кварцвинил Moduleo Roots 40 Country Oak 24958Q, толщина 2,35 мм, защитный слой 0,4 мм (класс 32). Формат планки 132 × 19,6 см, в упаковке 15 шт / 3,88 м² (≈ 10 554 ₽/уп). Шоурум А-паркет: Санкт-Петербург, ул. Маршала Говорова, 25.</description>
+        <description>Клеевой кварцвинил Moduleo Roots 40 Country Oak 24958Q, толщина 2,4 мм, защитный слой 0,4 мм (класс 32). Формат планки 132 × 19,6 см, в упаковке 15 шт / 3,88 м² (≈ 10 554 ₽/уп). Шоурум А-паркет: Санкт-Петербург, ул. Маршала Говорова, 25.</description>
         <country_of_origin>Бельгия</country_of_origin>
-        <param name="Толщина" unit="мм">2,35</param>
+        <param name="Толщина" unit="мм">2,4</param>
         <param name="Защитный слой" unit="мм">0,4</param>
         <param name="Класс">32</param>
         <param name="Размер планки" unit="см">132 × 19,6</param>
@@ -57,9 +57,9 @@
         <vendor>Moduleo</vendor>
         <vendorCode>R40-46990</vendorCode>
         <name>Moduleo Roots 40 Cantera 46990M</name>
-        <description>Клеевой кварцвинил Moduleo Roots 40 Cantera 46990M, толщина 2,35 мм, защитный слой 0,4 мм (класс 32). Формат планки 65,9 × 32,9 см, в упаковке 18 шт / 3,9 м² (≈ 10 608 ₽/уп). Шоурум А-паркет: Санкт-Петербург, ул. Маршала Говорова, 25.</description>
+        <description>Клеевой кварцвинил Moduleo Roots 40 Cantera 46990M, толщина 2,4 мм, защитный слой 0,4 мм (класс 32). Формат планки 65,9 × 32,9 см, в упаковке 18 шт / 3,9 м² (≈ 10 608 ₽/уп). Шоурум А-паркет: Санкт-Петербург, ул. Маршала Говорова, 25.</description>
         <country_of_origin>Бельгия</country_of_origin>
-        <param name="Толщина" unit="мм">2,35</param>
+        <param name="Толщина" unit="мм">2,4</param>
         <param name="Защитный слой" unit="мм">0,4</param>
         <param name="Класс">32</param>
         <param name="Размер планки" unit="см">65,9 × 32,9</param>
@@ -74,9 +74,9 @@
         <vendor>Moduleo</vendor>
         <vendorCode>R40-46921</vendorCode>
         <name>Moduleo Roots 40 Cantera 46921M</name>
-        <description>Клеевой кварцвинил Moduleo Roots 40 Cantera 46921M, толщина 2,35 мм, защитный слой 0,4 мм (класс 32). Формат планки 65,9 × 32,9 см, в упаковке 18 шт / 3,9 м² (≈ 10 608 ₽/уп). Шоурум А-паркет: Санкт-Петербург, ул. Маршала Говорова, 25.</description>
+        <description>Клеевой кварцвинил Moduleo Roots 40 Cantera 46921M, толщина 2,4 мм, защитный слой 0,4 мм (класс 32). Формат планки 65,9 × 32,9 см, в упаковке 18 шт / 3,9 м² (≈ 10 608 ₽/уп). Шоурум А-паркет: Санкт-Петербург, ул. Маршала Говорова, 25.</description>
         <country_of_origin>Бельгия</country_of_origin>
-        <param name="Толщина" unit="мм">2,35</param>
+        <param name="Толщина" unit="мм">2,4</param>
         <param name="Защитный слой" unit="мм">0,4</param>
         <param name="Класс">32</param>
         <param name="Размер планки" unit="см">65,9 × 32,9</param>
@@ -91,9 +91,9 @@
         <vendor>Moduleo</vendor>
         <vendorCode>R40-22110</vendorCode>
         <name>Moduleo Roots 40 Midland Oak 22110Q</name>
-        <description>Клеевой кварцвинил Moduleo Roots 40 Midland Oak 22110Q, толщина 2,35 мм, защитный слой 0,4 мм (класс 32). Формат планки 132 × 19,6 см, в упаковке 15 шт / 3,88 м² (≈ 10 554 ₽/уп). Шоурум А-паркет: Санкт-Петербург, ул. Маршала Говорова, 25.</description>
+        <description>Клеевой кварцвинил Moduleo Roots 40 Midland Oak 22110Q, толщина 2,4 мм, защитный слой 0,4 мм (класс 32). Формат планки 132 × 19,6 см, в упаковке 15 шт / 3,88 м² (≈ 10 554 ₽/уп). Шоурум А-паркет: Санкт-Петербург, ул. Маршала Говорова, 25.</description>
         <country_of_origin>Бельгия</country_of_origin>
-        <param name="Толщина" unit="мм">2,35</param>
+        <param name="Толщина" unit="мм">2,4</param>
         <param name="Защитный слой" unit="мм">0,4</param>
         <param name="Класс">32</param>
         <param name="Размер планки" unit="см">132 × 19,6</param>
@@ -108,9 +108,9 @@
         <vendor>Moduleo</vendor>
         <vendorCode>R40-22821</vendorCode>
         <name>Moduleo Roots 40 Midland Oak 22821Q</name>
-        <description>Клеевой кварцвинил Moduleo Roots 40 Midland Oak 22821Q, толщина 2,35 мм, защитный слой 0,4 мм (класс 32). Формат планки 132 × 19,6 см, в упаковке 15 шт / 3,88 м² (≈ 10 554 ₽/уп). Шоурум А-паркет: Санкт-Петербург, ул. Маршала Говорова, 25.</description>
+        <description>Клеевой кварцвинил Moduleo Roots 40 Midland Oak 22821Q, толщина 2,4 мм, защитный слой 0,4 мм (класс 32). Формат планки 132 × 19,6 см, в упаковке 15 шт / 3,88 м² (≈ 10 554 ₽/уп). Шоурум А-паркет: Санкт-Петербург, ул. Маршала Говорова, 25.</description>
         <country_of_origin>Бельгия</country_of_origin>
-        <param name="Толщина" unit="мм">2,35</param>
+        <param name="Толщина" unit="мм">2,4</param>
         <param name="Защитный слой" unit="мм">0,4</param>
         <param name="Класс">32</param>
         <param name="Размер планки" unit="см">132 × 19,6</param>
@@ -413,9 +413,9 @@
         <vendor>Moduleo</vendor>
         <vendorCode>R40-24130</vendorCode>
         <name>Moduleo Roots 40 Country Oak 24130Q</name>
-        <description>Клеевой кварцвинил Moduleo Roots 40 Country Oak 24130Q, толщина 2,35 мм, защитный слой 0,4 мм (класс 32). Формат планки 132 × 19,6 см, в упаковке 15 шт / 3,88 м² (≈ 10 554 ₽/уп). Шоурум А-паркет: Санкт-Петербург, ул. Маршала Говорова, 25.</description>
+        <description>Клеевой кварцвинил Moduleo Roots 40 Country Oak 24130Q, толщина 2,4 мм, защитный слой 0,4 мм (класс 32). Формат планки 132 × 19,6 см, в упаковке 15 шт / 3,88 м² (≈ 10 554 ₽/уп). Шоурум А-паркет: Санкт-Петербург, ул. Маршала Говорова, 25.</description>
         <country_of_origin>Бельгия</country_of_origin>
-        <param name="Толщина" unit="мм">2,35</param>
+        <param name="Толщина" unit="мм">2,4</param>
         <param name="Защитный слой" unit="мм">0,4</param>
         <param name="Класс">32</param>
         <param name="Размер планки" unit="см">132 × 19,6</param>
@@ -430,9 +430,9 @@
         <vendor>Moduleo</vendor>
         <vendorCode>R40-22231</vendorCode>
         <name>Moduleo Roots 40 Midland Oak 22231Q</name>
-        <description>Клеевой кварцвинил Moduleo Roots 40 Midland Oak 22231Q, толщина 2,35 мм, защитный слой 0,4 мм (класс 32). Формат планки 132 × 19,6 см, в упаковке 15 шт / 3,88 м² (≈ 10 554 ₽/уп). Шоурум А-паркет: Санкт-Петербург, ул. Маршала Говорова, 25.</description>
+        <description>Клеевой кварцвинил Moduleo Roots 40 Midland Oak 22231Q, толщина 2,4 мм, защитный слой 0,4 мм (класс 32). Формат планки 132 × 19,6 см, в упаковке 15 шт / 3,88 м² (≈ 10 554 ₽/уп). Шоурум А-паркет: Санкт-Петербург, ул. Маршала Говорова, 25.</description>
         <country_of_origin>Бельгия</country_of_origin>
-        <param name="Толщина" unit="мм">2,35</param>
+        <param name="Толщина" unit="мм">2,4</param>
         <param name="Защитный слой" unit="мм">0,4</param>
         <param name="Класс">32</param>
         <param name="Размер планки" unit="см">132 × 19,6</param>
