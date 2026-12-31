@@ -500,6 +500,49 @@
         font-size: 15px;
       }
     }
+    @media (max-width: 640px) {
+      #top > section:first-of-type > div {
+        padding-top: 20px;
+        padding-bottom: 36px;
+      }
+      #top > section:first-of-type .lg\:col-span-6.space-y-6 > * + * {
+        margin-top: 14px;
+      }
+      #top > section:first-of-type .lg\:col-span-6 > div.inline-flex {
+        padding: 4px 10px;
+        font-size: 11px;
+        line-height: 1.25;
+      }
+      #top > section:first-of-type h1 {
+        font-size: 27px;
+        line-height: 1.13;
+      }
+      #top > section:first-of-type h1 + p {
+        font-size: 15px;
+        line-height: 1.45;
+      }
+      #top > section:first-of-type .flex.flex-col.sm\:flex-row {
+        gap: 10px;
+        padding-top: 2px;
+      }
+      #top > section:first-of-type .flex.flex-col.sm\:flex-row > a {
+        padding-top: 12px;
+        padding-bottom: 12px;
+        min-height: 46px;
+      }
+      .fab-stock {
+        right: 12px;
+        bottom: max(12px, env(safe-area-inset-bottom, 0px));
+        min-height: 44px;
+        padding: 10px 16px;
+        font-size: 14px;
+        gap: 7px;
+      }
+      .fab-stock svg {
+        width: 16px;
+        height: 16px;
+      }
+    }
   </style>
 </head>
 <body class="antialiased overflow-x-hidden selection:bg-oak/20 selection:text-ink">
