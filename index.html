@@ -443,6 +443,64 @@
   </script>
   <noscript><div><img src="https://mc.yandex.ru/watch/116251346" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   <!-- /Yandex.Metrika counter -->
+  <style>
+    #stockSearchInput { scroll-margin-top: 96px; }
+    .fab-stock {
+      position: fixed;
+      right: 16px;
+      bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+      z-index: 35;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 50px;
+      padding: 13px 20px;
+      border-radius: 9999px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: #1C1917;
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: 0.01em;
+      box-shadow: 0 10px 28px rgba(28, 25, 23, 0.34), 0 2px 6px rgba(28, 25, 23, 0.18);
+      cursor: pointer;
+      transition: opacity 0.2s ease, transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .fab-stock:hover {
+      background: #292524;
+      box-shadow: 0 14px 32px rgba(28, 25, 23, 0.4), 0 4px 10px rgba(28, 25, 23, 0.22);
+    }
+    .fab-stock:active {
+      transform: scale(0.97);
+    }
+    .fab-stock:focus-visible {
+      outline: 3px solid #D97706;
+      outline-offset: 2px;
+    }
+    .fab-stock.is-hidden {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px);
+    }
+    .fab-stock svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+    @media (min-width: 1024px) {
+      .fab-stock {
+        right: 28px;
+        bottom: 28px;
+        min-height: 52px;
+        padding: 14px 24px;
+        font-size: 15px;
+      }
+    }
+  </style>
 </head>
 <body class="antialiased overflow-x-hidden selection:bg-oak/20 selection:text-ink">
 
@@ -2923,5 +2981,59 @@
       </div>
     </div>
   </div>
+  <button id="fabStockBtn" type="button" class="fab-stock" aria-label="Перейти к поиску по наличию и ввести номер цвета или артикул">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="11" cy="11" r="7"></circle>
+      <path d="m20 20-3.5-3.5"></path>
+    </svg>
+    <span>Наличие</span>
+  </button>
+  <script>
+    (function () {
+      var btn = document.getElementById('fabStockBtn');
+      var input = document.getElementById('stockSearchInput');
+      if (!btn || !input) return;
+
+      btn.addEventListener('click', function () {
+        var header = document.querySelector('header');
+        var offset = (header ? header.getBoundingClientRect().height : 72) + 24;
+        var targetTop = input.getBoundingClientRect().top + window.pageYOffset - offset;
+        window.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
+        try { input.focus({ preventScroll: true }); } catch (e) { input.focus(); }
+        window.setTimeout(function () {
+          if (document.activeElement !== input) {
+            try { input.focus({ preventScroll: true }); } catch (e) { input.focus(); }
+          }
+        }, 450);
+      });
+
+      var inputVisible = false;
+      var footerVisible = false;
+      var updateVisibility = function () {
+        btn.classList.toggle('is-hidden', inputVisible || footerVisible);
+      };
+
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.target === input) inputVisible = entry.isIntersecting;
+            if (entry.target.tagName === 'FOOTER') footerVisible = entry.isIntersecting;
+          });
+          updateVisibility();
+        }, { threshold: 0.1 });
+        io.observe(input);
+        var footer = document.querySelector('footer');
+        if (footer) io.observe(footer);
+      } else {
+        var checkScroll = function () {
+          var rect = input.getBoundingClientRect();
+          inputVisible = rect.top < window.innerHeight && rect.bottom > 0;
+          updateVisibility();
+        };
+        window.addEventListener('scroll', checkScroll, { passive: true });
+        checkScroll();
+      }
+    })();
+  </script>
 </body>
 </html>
